@@ -43,5 +43,5 @@ You can find your Minecraft folder using either method:
    - **If using a custom instance:** Open your launcher, find the instance where YSM is installed, and open its folder instead.
 3. Navigate to `config/yes_steve_model`.
 4. Place the downloaded model files inside the folder.
-5. Launch Minecraft and enjoy!
-
+5. **Do not unzip or extract any files.** Keep them as downloaded.
+6. Launch Minecraft and enjoy!

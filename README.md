@@ -45,3 +45,9 @@ You can find your Minecraft folder using either method:
 4. Place the downloaded model files inside the folder.
 5. **Do not unzip or extract any files.** Keep them as downloaded.
 6. Launch Minecraft and enjoy!
+
+# Yes Steve Model
+
+For more models, visit the link below:
+
+🔗 [More Yes Steve Models](https://github.com/Elaina69/Yes-Steve-Model-Repo/tree/main)
